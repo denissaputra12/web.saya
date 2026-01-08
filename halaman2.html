@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Nama koraban</title>
+    </head>
+    <body style="text-align: center;">
+        
+        <h1>Data koraban</h1>
+        <p> Nama korban</p>
+        <h2 id="hasil"></h2>
+
+        <script>
+
+            const params = new
+            URLSearchParams(window.location.search);
+            const nama = params.get("ocid");
+
+            document.getElementById("hasil").innerText = nama;
+            </script>
+
+        
+    </body>
+</html>
