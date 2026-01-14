@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+   <title>Portofolio Saya</title>
+</head>
+<body>
+
+    <!-- Navbar -->
+     <nav>
+        <ul>
+        <a href="file:///home/dalang/teest/index2.html" style="color: #076bee;">Home</a> |
+        <a href="#" style="color: #0a68e4;">Tentang Saya</a> |
+        <a href="#" style="color: #0b6dee;">Proyek Saya</a> |
+        <a href="#" style="color: #0971fa;">Pengalaman</a> |
+        <a href="https://web.whatsapp.com/" style="color: #076aeb;">Kontak</a>
+    </ul> 
+</nav> 
+   
+    </body>
+    </html>
+    <hr>
+
+    <!-- Judul -->
+    <center>
+        <h1 style="color: #38bdf8;">Portofolio Saya</h1>
+    </center>
+
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #2c030c;
+            color: #3deb08;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 20px;
+        }
+
+        .card {
+            border: 2px solid #0808eb;
+            border-radius: 14px;
+            padding: 30px;
+            margin-bottom: 40px;
+            background-color: #74071f;
+        }
+
+        /* Tentang Saya */
+        .profile {
+            text-align: center;
+        }
+
+        .profile img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid #e7f70e;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .profile h2 {
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+
+        .profile p {
+            font-size: 14px;
+            color: #cbd5f5;
+            line-height: 1.7;
+        }
+
+        /* Proyek */
+        .section-title {
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            border: 2px solid #ee01f7;
+            border-radius: 12px;
+            padding: 20px;
+            background-color: #47411a;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+
+        .project-card h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        .project-card p {
+            font-size: 14px;
+            color: #fff7f6;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 14px;
+            color: #f3f6fa;
+        }
+
+        footer a {
+            color: #e5e7eb;
+            margin: 0 10px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        footer a:hover {
+            color: #f8f3f3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Tentang Saya -->
+        <div class="card profile">
+            <center>
+            <img src="nis.jpeg" alt="Foto Profil">
+            </center>
+            <h2>Tentang Saya</h2>
+            <p>
+                Perkenalkan nama saya <b>Denis Saputra</b>, saya sekolah di <b>SMK BABUNNAJAH</b> jurusan RPL.
+                Saya mendalami bidang komputer dan memiliki pengalaman dalam bidang web developer.
+            </p>
+        </div>
+
+        <!-- Proyek -->
+        <div class="card">
+            <center>
+            <h2 class="section-title">Proyek Saya</h2>
+           
+            <div class="projects">
+                <div class="project-card">
+                    <h3>Proyek 1</h3>
+                    <p>Membuat website monitoring web menggunakan Uptime Kuma.</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Proyek 2</h3>
+                    <p>Membuat n8n untuk alert dari WhatsApp ke Discord.</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Proyek 3</h3>
+                    <p>Coming Soon.</p>
+                </div>
+            </div>
+        </div>
+ </center>
+        <!-- Footer -->
+        <footer>
+            <div>
+                <a href="https://email.com/saputradynis@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://github.com/denissaputra12/web.saya"><i class="fa-brands fa-github"></i></a>
+                <a href="https://instagram.com/dyniss_"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <p>© 2025 Nvrl. All rights reserved.</p>
+        </footer>
+
+    </div>
+</body>
+</html>
+

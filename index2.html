@@ -1,99 +1,87 @@
+
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <title>Kecelakaan Lalu Lintas</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-    <div class="header">
-        <span class="tag">|</span>#Kecelakaan Lalu Lintas
-    </div>
-<hr>
-    <div class="tabs">
-        <div class="tab active" onclick="ubahTab(this)">Semua</div>
-        <div class="tab" onclick="ubahTab(this)">Artikel</div>
-        <div class="tab" onclick="ubahTab(this)">Video</div>
-    </div>
-<hr>
-    <div class="info">
-        Ada beberapa artikrl dan 3 foto web tersebut
-    </div>
-
-    <div class="filter">
-        <button class="btn active" onclick="ubahFilter(this)">Terbaru</button>
-        <button class="btn" onclick="ubahFilter(this)">Terlama</button>
-    </div>
-
-    <div class="card">
-        <img src="ttd.jpg" alt="Gambar Berita">
-    </div>
-
-    <script src="script.js"></script>
-
-
-    <html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <title>News List</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-<div class="news-container">
-
-    <div class="news-card">
-        <img src="p.jpeg" alt="p.jpeg" width="300" height="230">
-        <div class="news-content">
-            <h2>Kronologi Tabrakan Beruntun 5 Mobil di Lampu Merah Serpong</h2>
-            <p class="category">News</p>
-            <span class="date">2 Januari 2026</span>
-        </div>
-    </div>
-
-    <div class="news-card">
-        <img src="0.jpeg" alt="Kapolda">
-        <div class="news-content">
-            <h2>Kapolda Sumut Sebut Lalu Lintas Turun 21 Persen, Korban Jiwa 1.225 Sepanjang 2025</h2>
-            <p class="category">Regional</p>
-            <span class="date">2 Januari 2026</span>
-        </div>
-    </div>
-
-    <div class="news-card">
-        <img src="b.jpeg" alt="Kecelakaan">
-        <div class="news-content">
-            <h2>Kecelakaan Maut di Jalur Tanjungsari Bogor-Cianjur: Pengendara Motor Tewas Usai Terserempet</h2>
-            <p class="category">Regional</p>
-            <span class="date">1 Januari 2026</span>
-        </div>
-    </div>
-
-</div>
-
-<script src="script.js"></script>
-
- 
-<html lang="id">
-<head>
   <meta charset="UTF-8">
-  <title>Data Kontak</title>
-  <style>
-    .info {
-      color: white;
-      font-size: 16px;
-      font-weight: bold; /* bikin tebal */
-    }
-  </style>
+  <title>LaluLintasNews</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
 </head>
 <body>
 
-  <div class="info">
-    <p>Email: dynis004@gmail.com</p>
-    <p>No HP: 0822-3333-4444</p>
-    <p>Jalan Raya: 12, Pandeglang, Banten</p>
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">🚦 LaluLintasNews</div>
+  <ul class="nav-menu">
+    <li><a href="#">Home</a></li>
+    <li><a href="https://tribratanews.gorontalo.polri.go.id/polres-boalemo/22230/polres-boalemo-kawal-jalannya-kegiatan-kampanye-dari-partai-amanat-nasyonal/">Nasional</a></li>
+    <li><a href="https://ketapang.suarakalbar.co.id/2026/01/polisi-ungkap-penyebab-kecelakaan-maut.html">Kriminal</a></li>
+    <li><a href="https://web.whatsapp.com/">Kontak</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<header class="hero">
+  <div class="hero-content">
+    <h1>Asal Usul Kecelakaan Lalu Lintas</h1>
+    <p>Faktor manusia, kendaraan, dan lingkungan menjadi penyebab utama kecelakaan di jalan raya.</p>
+    <nav>
+    
+    </nav>
+    <a href="index3.html" class="btn">Baca Selengkapnya</a>
   </div>
+</header>
+
+<!-- Search -->
+<section class="search-section">
+  <input type="text" id="searchInput" placeholder="Cari berita...">
+</section>
+
+<!-- Berita -->
+<section class="news">
+  <h2>📰 Berita Terkini</h2>
+  <div class="news-grid" id="newsList">
+
+    <div class="news-card">
+      <img src="b.jpeg">
+      <div class="news-content">
+        <h3>Kronologi Tabrakan Beruntun</h3>
+        <p>Terjadi di lampu merah Serpong...</p>
+        <span>7 Januari 2025</span>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <img src="0.jpeg">
+      <div class="news-content">
+        <h3>Kecelakaan Tol Cipularang</h3>
+        <p>Diduga akibat rem blong...</p>
+        <span>6 Januari 2025</span>
+      </div>
+    </div>
+
+    <div class="news-card">
+      <img src="ttd.jpg">
+      <div class="news-content">
+        <h3>Kecelakaan Motor vs Truk</h3>
+        <p>Terjadi di jalur pantura...</p>
+        <span>5 Januari 2025</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <footer>
+    <p>📧 Email: dynis004@gmail.com</p>
+    <p>📍 Pandeglang, Banten</p>
+    <p>   nomor hp: 0828-3333-4443</p>
+  <p>© 2026 LaluLintasNews | Dibuat dengan ❤️</p>
+</footer>
 
 </body>
 </html>
+

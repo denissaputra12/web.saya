@@ -17,3 +17,17 @@ document.querySelectorAll(".news-card").forEach(card => {
     });
 });
 
+// Search berita
+const searchInput = document.getElementById("searchInput");
+const newsCards = document.querySelectorAll(".news-card");
+
+searchInput.addEventListener("keyup", () => {
+  const keyword = searchInput.value.toLowerCase();
+
+  newsCards.forEach(card => {
+    const title = card.querySelector("h3").innerText.toLowerCase();
+    card.style.display = title.includes(keyword) ? "block" : "none";
+  });
+});
+
+

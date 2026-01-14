@@ -8,7 +8,7 @@ body {
 /* Header */
 .header {
     padding: 15px;
-    font-size: 26px;
+    font-size: 30px;
     font-weight: bold;
     border-bottom: 1px solid #333;
 }
@@ -40,7 +40,7 @@ body {
 .info {
     padding: 15px;
     color: #ccc;
-    font-size: 14px;
+    font-size: 30px;
 }
 
 /* Filter */
@@ -132,4 +132,278 @@ body {
     font-size: 13px;
     color: #777;
 }
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: #020617;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .logo {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+header nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #cbd5f5;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: #38bdf8;
+}
+
+/* Hero */
+.hero {
+    height: 70vh;
+    background: url('https://source.unsplash.com/1600x900/?car,crash') center/cover no-repeat;
+    position: relative;
+}
+
+.hero-overlay {
+    background: rgba(0,0,0,0.6);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    max-width: 700px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin-top: 15px;
+    color: #d1d5db;
+}
+
+/* Content */
+.container {
+    padding: 50px;
+}
+
+.container h2 {
+    margin-bottom: 30px;
+}
+
+/* News Grid */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.news-card {
+    background: #020617;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.news-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.news-card .content {
+    padding: 20px;
+}
+
+.news-card h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.news-card span {
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+.news-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+}
+
+/* Footer */
+footer {
+    background: #020617;
+    padding: 30px;
+    text-align: center;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 15px 50px;
+  background: rgba(15, 23, 42, 0.8);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+}
+
+.nav-menu li a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #e5e7eb;
+  transition: 0.3s;
+}
+
+.nav-menu li a:hover {
+  color: #38bdf8;
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  background: linear-gradient(to right, #020617, #020617cc),
+              url('https://picsum.photos/1200/800') center/cover;
+  display: flex;
+  align-items: center;
+  padding: 0 50px;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 12px 25px;
+  border: none;
+  background: #38bdf8;
+  color: #020617;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Search */
+.search-section {
+  padding: 40px 50px;
+  text-align: center;
+}
+
+.search-section input {
+  width: 60%;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+}
+
+/* News */
+.news {
+  padding: 50px;
+}
+
+.news h2 {
+  margin-bottom: 25px;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.news-card {
+  background: #020617;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.4s;
+}
+
+.news-card:hover {
+  transform: translateY(-10px);
+}
+
+.news-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.news-content {
+  padding: 15px;
+}
+
+.news-content h3 {
+  margin-bottom: 10px;
+}
+
+.news-content span {
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+  margin-top: 50px;
+}
+
 
